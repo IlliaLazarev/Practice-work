@@ -1,0 +1,61 @@
+.genre {
+  padding: 20px;
+  margin: 10px 0;
+  border-radius: 10px;
+}
+.genre.action {
+  background-color: white;
+}
+.genre.comedy {
+  background-color: rgb(254.8857142857, 253.3428571429, 249.1142857143);
+}
+.genre.drama {
+  background-color: rgb(213.8387096774, 226.4677419355, 238.1612903226);
+}
+.genre .movie-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 250px;
+}
+.genre .movie-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+.genre .movie-card h3 {
+  margin: 10px 0 5px;
+}
+.genre .movie-card p {
+  color: #777;
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+  }
+  .movie-card {
+    max-width: 100%;
+  }
+}
+@media (max-width: 900px) {
+  .genre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+body {
+  font-family: "Arial, sans-serif";
+  background: #f0f0f0;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #222;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,17 @@
+@include respond(phone) {
+  body {
+    font-size: 14px;
+  }
+
+  .movie-card {
+    max-width: 100%;
+  }
+}
+
+@include respond(tablet) {
+  .genre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}

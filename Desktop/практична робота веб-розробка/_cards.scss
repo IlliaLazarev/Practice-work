@@ -1,0 +1,14 @@
+.genre {
+  padding: 20px;
+  margin: 10px 0;
+  border-radius: $border-radius;
+
+  &.action { background-color: lighten($color-action, 40%); }
+  &.comedy { background-color: lighten($color-comedy, 40%); }
+  &.drama { background-color: lighten($color-drama, 40%); }
+
+  .movie-card {
+    @include movie-card;
+    max-width: 250px;
+  }
+}

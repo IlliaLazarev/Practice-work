@@ -1,0 +1,29 @@
+@mixin movie-card {
+  background: #fff;
+  border-radius: $border-radius;
+  padding: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+
+  img {
+    width: 100%;
+    border-radius: $border-radius;
+  }
+
+  h3 {
+    margin: 10px 0 5px;
+  }
+
+  p {
+    color: #777;
+  }
+}
+
+// Міксин для адаптивності
+@mixin respond($breakpoint) {
+  @if $breakpoint == phone {
+    @media (max-width: 600px) { @content; }
+  } @else if $breakpoint == tablet {
+    @media (max-width: 900px) { @content; }
+  }
+}
